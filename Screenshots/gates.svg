@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="700" viewBox="0 0 1180 700" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="1180" height="700" fill="#0d1117"/>
+<text x="40" y="38" fill="#e6edf3" font-size="19" font-weight="700" text-anchor="start">Quality&#160;gates</text>
+<text x="190" y="38" fill="#8b949e" font-size="13" font-weight="400" text-anchor="start">every&#160;figure&#160;produced&#160;by&#160;the&#160;named&#160;tool&#160;on&#160;a&#160;clean&#160;build</text>
+<rect x="40" y="62" width="260" height="104" rx="8" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/>
+<circle cx="278" cy="84" r="7" fill="#3fb950" opacity="0.25"/>
+<path d="M274,84 l3,3.5 l6,-7" stroke="#3fb950" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="58" y="88" fill="#8b949e" font-size="12" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">swift&#160;build</text>
+<text x="58" y="128" fill="#e6edf3" font-size="27" font-weight="700" text-anchor="start">0</text>
+<text x="58" y="152" fill="#8b949e" font-size="11" font-weight="400" text-anchor="start">warnings,&#160;0&#160;errors</text>
+<rect x="320" y="62" width="260" height="104" rx="8" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/>
+<circle cx="558" cy="84" r="7" fill="#3fb950" opacity="0.25"/>
+<path d="M554,84 l3,3.5 l6,-7" stroke="#3fb950" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="338" y="88" fill="#8b949e" font-size="12" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">swift&#160;test</text>
+<text x="338" y="128" fill="#e6edf3" font-size="27" font-weight="700" text-anchor="start">74</text>
+<text x="338" y="152" fill="#8b949e" font-size="11" font-weight="400" text-anchor="start">tests&#160;in&#160;20&#160;suites,&#160;0&#160;failures</text>
+<rect x="600" y="62" width="260" height="104" rx="8" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/>
+<circle cx="838" cy="84" r="7" fill="#3fb950" opacity="0.25"/>
+<path d="M834,84 l3,3.5 l6,-7" stroke="#3fb950" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="618" y="88" fill="#8b949e" font-size="12" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">llvm-cov&#160;report</text>
+<text x="618" y="128" fill="#e6edf3" font-size="27" font-weight="700" text-anchor="start">100.00%</text>
+<text x="618" y="152" fill="#8b949e" font-size="11" font-weight="400" text-anchor="start">regions,&#160;functions,&#160;lines</text>
+<rect x="880" y="62" width="260" height="104" rx="8" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/>
+<circle cx="1118" cy="84" r="7" fill="#3fb950" opacity="0.25"/>
+<path d="M1114,84 l3,3.5 l6,-7" stroke="#3fb950" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="898" y="88" fill="#8b949e" font-size="12" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">swiftlint&#160;--strict</text>
+<text x="898" y="128" fill="#e6edf3" font-size="27" font-weight="700" text-anchor="start">0</text>
+<text x="898" y="152" fill="#8b949e" font-size="11" font-weight="400" text-anchor="start">violations&#160;in&#160;22&#160;files</text>
+<text x="40" y="206" fill="#e6edf3" font-size="14" font-weight="600" text-anchor="start">100.00%&#160;on&#160;every&#160;library&#160;file</text>
+<text x="300" y="206" fill="#8b949e" font-size="11" font-weight="400" text-anchor="start">regions&#160;·&#160;functions&#160;·&#160;lines&#160;—&#160;no&#160;exclusions,&#160;no&#160;pragmas</text>
+<rect x="40" y="222" width="1100" height="374" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="64" y="248" fill="#6e7681" font-size="10.5" font-weight="600" text-anchor="start">file</text>
+<text x="700" y="248" fill="#6e7681" font-size="10.5" font-weight="600" text-anchor="start">regions</text>
+<text x="850" y="248" fill="#6e7681" font-size="10.5" font-weight="600" text-anchor="start">functions</text>
+<text x="1000" y="248" fill="#6e7681" font-size="10.5" font-weight="600" text-anchor="start">lines</text>
+<line x1="56" y1="258" x2="1124" y2="258" stroke="#30363d"/>
+<rect x="56" y="268" width="1068" height="17" fill="#0d1117" opacity="0.6"/>
+<text x="64" y="280" fill="#c9d1d9" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">AssociationScorer.swift</text>
+<text x="700" y="280" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="850" y="280" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="1000" y="280" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="64" y="297" fill="#c9d1d9" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">ContingencyTable.swift</text>
+<text x="700" y="297" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="850" y="297" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="1000" y="297" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<rect x="56" y="302" width="1068" height="17" fill="#0d1117" opacity="0.6"/>
+<text x="64" y="314" fill="#c9d1d9" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">CorrelationBasis.swift</text>
+<text x="700" y="314" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="850" y="314" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="1000" y="314" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="64" y="331" fill="#c9d1d9" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">EffectiveVoteEstimate.swift</text>
+<text x="700" y="331" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="850" y="331" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="1000" y="331" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<rect x="56" y="336" width="1068" height="17" fill="#0d1117" opacity="0.6"/>
+<text x="64" y="348" fill="#c9d1d9" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">EffectiveVoteEstimator.swift</text>
+<text x="700" y="348" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="850" y="348" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="1000" y="348" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="64" y="365" fill="#c9d1d9" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">EstimationOutcome.swift</text>
+<text x="700" y="365" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="850" y="365" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="1000" y="365" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<rect x="56" y="370" width="1068" height="17" fill="#0d1117" opacity="0.6"/>
+<text x="64" y="382" fill="#c9d1d9" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">FisherInterval.swift</text>
+<text x="700" y="382" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="850" y="382" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="1000" y="382" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="64" y="399" fill="#c9d1d9" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">JudgeIdentity.swift</text>
+<text x="700" y="399" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="850" y="399" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="1000" y="399" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<rect x="56" y="404" width="1068" height="17" fill="#0d1117" opacity="0.6"/>
+<text x="64" y="416" fill="#c9d1d9" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">MarginStratum.swift</text>
+<text x="700" y="416" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="850" y="416" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="1000" y="416" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="64" y="433" fill="#c9d1d9" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">MeasuredDependence.swift</text>
+<text x="700" y="433" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="850" y="433" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="1000" y="433" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<rect x="56" y="438" width="1068" height="17" fill="#0d1117" opacity="0.6"/>
+<text x="64" y="450" fill="#c9d1d9" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">ObservationHistory.swift</text>
+<text x="700" y="450" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="850" y="450" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="1000" y="450" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="64" y="467" fill="#c9d1d9" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">PairwiseAssociation.swift</text>
+<text x="700" y="467" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="850" y="467" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="1000" y="467" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<rect x="56" y="472" width="1068" height="17" fill="#0d1117" opacity="0.6"/>
+<text x="64" y="484" fill="#c9d1d9" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">PanelAudit.swift</text>
+<text x="700" y="484" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="850" y="484" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="1000" y="484" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="64" y="501" fill="#c9d1d9" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">PanelLedger.swift</text>
+<text x="700" y="501" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="850" y="501" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="1000" y="501" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<rect x="56" y="506" width="1068" height="17" fill="#0d1117" opacity="0.6"/>
+<text x="64" y="518" fill="#c9d1d9" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">PanelObservation.swift</text>
+<text x="700" y="518" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="850" y="518" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="1000" y="518" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="64" y="535" fill="#c9d1d9" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">PowerPolicy.swift</text>
+<text x="700" y="535" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="850" y="535" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="1000" y="535" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<rect x="56" y="540" width="1068" height="17" fill="#0d1117" opacity="0.6"/>
+<text x="64" y="552" fill="#c9d1d9" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">StratumComparison.swift</text>
+<text x="700" y="552" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="850" y="552" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="1000" y="552" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="64" y="569" fill="#c9d1d9" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">Verdict.swift</text>
+<text x="700" y="569" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="850" y="569" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<text x="1000" y="569" fill="#3fb950" font-size="11.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="start">100.00%</text>
+<rect x="40" y="614" width="1100" height="52" rx="8" fill="#0d2117" stroke="#3fb950" stroke-width="1.5"/>
+<text x="60" y="638" fill="#7ee787" font-size="12" font-weight="600" text-anchor="start">Five&#160;unreachable&#160;branches&#160;were&#160;removed&#160;rather&#160;than&#160;excluded:</text>
+<text x="60" y="656" fill="#8b949e" font-size="11" font-weight="400" text-anchor="start">two&#160;guard&#160;clauses&#160;a&#160;non-degenerate&#160;contingency&#160;table&#160;makes&#160;impossible,&#160;and&#160;three&#160;??&#160;autoclosures&#160;no&#160;input&#160;could&#160;reach.</text>
+</svg>
