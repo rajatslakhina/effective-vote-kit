@@ -14,10 +14,10 @@ struct PhiTests {
     private let scorer = PhiCoefficientScorer()
 
     @Test("phi on a hand-checkable table")
-    func known() {
+    func known() throws {
         let table = ContingencyTable(bothTrue: 3, leftOnly: 1, rightOnly: 1, bothFalse: 3)
-        let value = try? #require(scorer.coefficient(for: table))
-        #expect(abs((value ?? 0) - 0.5) < 1e-12)
+        let value = try #require(scorer.coefficient(for: table))
+        #expect(abs(value - 0.5) < 1e-12)
         #expect(scorer.name == "phi")
     }
 
@@ -39,12 +39,12 @@ struct KappaTests {
     private let scorer = CohensKappaScorer()
 
     @Test("kappa and phi separate when the base rates are unequal")
-    func divergesFromPhi() {
+    func divergesFromPhi() throws {
         let table = ContingencyTable(bothTrue: 5, leftOnly: 0, rightOnly: 3, bothFalse: 2)
-        let kappa = try? #require(scorer.coefficient(for: table))
-        let phi = try? #require(PhiCoefficientScorer().coefficient(for: table))
-        #expect(abs((kappa ?? 0) - 0.4) < 1e-12)
-        #expect(abs((phi ?? 0) - 0.5) < 1e-12)
+        let kappa = try #require(scorer.coefficient(for: table))
+        let phi = try #require(PhiCoefficientScorer().coefficient(for: table))
+        #expect(abs(kappa - 0.4) < 1e-12)
+        #expect(abs(phi - 0.5) < 1e-12)
         #expect(scorer.name == "kappa")
     }
 
